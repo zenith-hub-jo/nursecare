@@ -214,8 +214,8 @@
           heroCaptionBody: "Combines NIH ODS reference intakes, HSE vegan-pregnancy guidance, AHRQ teach-back methodology, and locally accessible legumes, whole grains, tahini, and fortified soy products.",
           stat1Val: "Weeks 14–27",
           stat1Lbl: "Second Trimester",
-          stat2Val: "9 Nutrients",
-          stat2Lbl: "B12, Protein, Iron, Ca, Vit D, Iodine, Zn, Choline, Omega-3",
+          stat2Val: "10 Nutrients",
+          stat2Lbl: "Protein, Iron, Ca, Iodine, B12, Vit D, Folate, Zn, Choline, ALA",
           stat3Val: "6 Steps",
           stat3Lbl: "Structured Antenatal Nursing Workflow",
           aimTitle: "Project Aim & SMART Objectives",
@@ -338,8 +338,8 @@
           heroCaptionBody: "تجمع بين القيم المرجعية لـ NIH ODS وإرشادات HSE للحمل النباتي ومنهجية AHRQ للتحقق من الفهم، مع أطعمة محلية مألوفة كالعدس والحمص والبرغل والطحينة ومنتجات الصويا المدعّمة.",
           stat1Val: "الأسابيع 14–27",
           stat1Lbl: "الثلث الثاني",
-          stat2Val: "9 عناصر",
-          stat2Lbl: "B12، البروتين، الحديد، الكالسيوم، د، اليود، الزنك، الكولين، أوميغا-3",
+          stat2Val: "10 عناصر",
+          stat2Lbl: "البروتين، الحديد، الكالسيوم، اليود، B12، د، الفولات، الزنك، الكولين، ALA",
           stat3Val: "6 خطوات",
           stat3Lbl: "مسار عمل تمريضي منظم في العيادة",
           aimTitle: "هدف المشروع والأهداف الذكية (SMART)",
@@ -1115,12 +1115,81 @@
         { id: "safety", critical: true, en: "Referral and safety clarity", ar: "وضوح الإحالة والسلامة السريرية" }
       ],
 
+      academic: {
+        fullTitle: {
+          en: "Development of a Nurse-Guided Nutritional Assessment and Education Toolkit for Vegan Pregnant Women During the Second Trimester",
+          ar: "تطوير حقيبة تقييم وتثقيف غذائي بقيادة التمريض للنساء الحوامل المتبعات للنظام النباتي الصرف خلال الثلث الثاني من الحمل"
+        },
+        intro: {
+          en: "Adequate maternal nutrition supports maternal health and fetal growth. While a carefully planned vegan diet can supply nutrients via legumes, soy foods, whole grains, vegetables, fruits, nuts, seeds, and fortified products, excluding all animal-derived foods requires particular attention to reliable vitamin B12 sources and the adequacy of protein, iron, calcium, iodine, vitamin D, folate, zinc, choline, and omega-3 fatty acids (Meulenbroeks et al., 2024; NIH ODS, 2025). Antenatal nurses are well positioned to explore dietary patterns, provide non-judgmental education, and refer concerns to obstetric clinicians or registered dietitians (Cross et al., 2022; HSE, 2025).",
+          ar: "تدعم التغذية السليمة للأم صحتها ونمو الجنين. ورغم أن النظام النباتي الصرف المخطط بعناية يوفر عناصر غذائية عبر البقوليات ومنتجات الصويا والحبوب الكاملة والخضروات والمكسرات والأطعمة المدعّمة، فإن استبعاد جميع المنتجات الحيوانية يتطلب انتباهاً خاصاً لمصدر موثوق لفيتامين B12 وكفاية البروتين والحديد والكالسيوم واليود وفيتامين د والفولات والزنك والكولين وأوميغا-3 (Meulenbroeks et al., 2024; NIH ODS, 2025). ويتمتع التمريض في عيادات الحمل بموقع محوري لاستكشاف النمط الغذائي وتقديم تثقيف غير حكمي والإحالة الآمنة (Cross et al., 2022; HSE, 2025)."
+        },
+        problem: {
+          en: "Research on vegan pregnancy remains limited, and dietary adequacy depends heavily on food selection, fortification, supplement use, and individual clinical circumstances. Antenatal clinics currently lack a concise, unified nurse-guided resource that integrates vegan-specific screening, practical food education, teach-back verification, and safe referral prompts for the second trimester without replacing individualized care.",
+          ar: "لا تزال الأبحاث حول الحمل النباتي محدودة، وتعتمد الكفاية الغذائية على اختيار الأطعمة والتدعيم والمكملات والظروف الفردية. وتفتقر عيادات متابعة الحمل إلى مورد تمريضي موحّد يجمع الفحص الغذائي الخاص بالنظام النباتي والتثقيف العملي والتحقق بأسلوب Teach-Back ومؤشرات الإحالة الآمنة للثلث الثاني دون أن يحل محل الرعاية الفردية."
+        },
+        searchStrategy: {
+          en: "Focused narrative review (2022–2026) consulting PubMed-indexed peer-reviewed studies and authoritative guidance from HSE, NIH ODS, and AHRQ. Core search concepts combined 'vegan pregnancy', 'strict vegetarian pregnancy', 'maternal and fetal outcomes', 'vitamin B12', 'iron', 'calcium', 'iodine', 'DHA', 'prenatal nutrition tool', and 'pregnancy nutrition education'. Strict vegetarian studies were retained only as contextual evidence.",
+          ar: "مراجعة سردية مركّزة (2022–2026) اعتمدت الدراسات المحكّمة المفهرسة في PubMed والإرشادات المهنية من HSE وNIH ODS وAHRQ، باستخدام كلمات مفتاحية شملت الحمل النباتي، ونتائج الأم والجنين، وB12 والحديد والكالسيوم واليود وDHA وأدوات التغذية التمريضية. وتم الإبقاء على دراسات النباتيين الصارمين كأدلة سياقية فقط."
+        },
+        researchGap: {
+          en: "The reviewed literature provides limited evidence for a single nurse-guided resource combining vegan-specific screening, practical food education, an illustrative menu, teach-back prompts, and clear referral boundaries for the second trimester. This prototype addresses that practical clinical resource gap without claiming to resolve gaps in clinical trial evidence.",
+          ar: "تُظهر الأدبيات المراجَعة ندرة وجود مورد تمريضي واحد يجمع الفحص الخاص بالحامل النباتية والتثقيف الغذائي العملي وخطة وجبات توضيحية وأسئلة Teach-Back وحدود إحالة واضحة للثلث الثاني. يعالج هذا المشروع تلك الفجوة العملية في الموارد التمريضية دون ادعاء سد فجوة الأدلة السريرية."
+        },
+        methodology: [
+          {
+            k: { en: "Project Design", ar: "تصميم المشروع" },
+            v: { en: "Developmental educational prototype preparing a draft toolkit and development plan; not a clinical trial, validation study, or human-participant study.", ar: "نموذج أكاديمي تطوري لإعداد حقيبة مسودة وخطة تطوير، وليس تجربة سريرية أو دراسة تحقق على مشاركات." }
+          },
+          {
+            k: { en: "Proposed Setting", ar: "مكان التطبيق المقترح" },
+            v: { en: "Antenatal clinics or maternal-health services (subject to institutional approval), operated by antenatal nurses for adult vegan women in weeks 14–27.", ar: "عيادات متابعة الحمل أو خدمات صحة الأم (بعد الموافقة المؤسسية)، للاستخدام من قِبل التمريض للحوامل النباتيات في الأسابيع 14–27." }
+          },
+          {
+            k: { en: "Materials & Resources", ar: "المواد والموارد" },
+            v: { en: "Current peer-reviewed literature, NIH ODS/HSE/AHRQ guidance, digital screening checklist, education cards, illustrative 7-day menu, teach-back & referral guides, and a blank content-review form.", ar: "الدراسات المحكّمة الحديثة، إرشادات NIH ODS وHSE وAHRQ، قائمة الفحص الرقمية، بطاقات التثقيف، قائمة الـ 7 أيام، دليل Teach-Back والإحالة، ونموذج المراجعة الفارغ." }
+          },
+          {
+            k: { en: "Evaluation Method", ar: "آلية التقييم المقترحة" },
+            v: { en: "Future descriptive content review by a maternity nurse and registered dietitian using Appendix D (6 criteria, 1–3 scale); any score below 3 on Scientific Accuracy or Referral/Safety Clarity triggers mandatory revision.", ar: "مراجعة محتوى وصفية مستقبلية من ممرضة أمومة وأخصائي تغذية مسجّل عبر الملحق D (6 معايير من 1 إلى 3)؛ وأي تقييم دون 3 في الدقة العلمية أو السلامة والإحالة يوجب التعديل قبل الاستخدام." }
+          }
+        ],
+        ethics: [
+          { en: "No participant recruitment or personal health data collection occurs in this developmental phase.", ar: "لا يتضمن هذا المشروع التطوري استقطاب مشاركات أو جمع أي بيانات صحية شخصية." },
+          { en: "Any future usability pilot requires formal institutional/IRB approval, voluntary participation, informed consent, and strict confidentiality safeguards.", ar: "أي تجربة استخدام مستقبلية تتطلب موافقة مؤسسية/أخلاقية رسمية، ومشاركة طوعية، وموافقة مستنيرة، وضمانات صارمة للسرية." },
+          { en: "Clinical safety boundary: the toolkit is non-diagnostic; nurses must not diagnose deficiencies or prescribe individual supplement doses.", ar: "حدود السلامة السريرية: الحقيبة غير تشخيصية؛ لا يشخّص التمريض النقص الغذائي ولا يصف جرعات مكملات فردية." },
+          { en: "Mandatory referral to obstetric and dietetic specialists for suspected anemia/deficiency, poor intake, bariatric surgery, thyroid disease, or high-risk pregnancy.", ar: "إحالة إلزامية لطبيب التوليد وأخصائي التغذية عند الاشتباه بفقر الدم أو النقص، أو ضعف المدخول، أو جراحة السمنة، أو أمراض الغدة الدرقية، أو الحمل عالي الخطورة." }
+        ],
+        discussion: {
+          outputs: {
+            en: "Development outputs comprise five structured draft components: (1) non-diagnostic maternal screening checklist, (2) 10-nutrient education cards + interactive plate & myth/fact activities, (3) Jordan-adapted illustrative 7-day menu, (4) teach-back & referral guide, and (5) blank content-review form. No clinical outcomes or reviewer ratings were collected.",
+            ar: "أسفر العمل التطويري عن خمسة مكونات مسودة منظمة: (1) قائمة فحص غير تشخيصية، (2) بطاقات لـ 10 عناصر غذائية مع نشاطي ابنِ طبقك وخرافة أم حقيقة، (3) قائمة 7 أيام توضيحية مكيّفة للأردن، (4) دليل Teach-Back والإحالة، و(5) نموذج مراجعة محتوى فارغ. ولم تُجمع نتائج سريرية أو تقييمات مشاركات."
+          },
+          limitations: {
+            en: "Materials remain unvalidated academic drafts not yet reviewed by external clinicians or tested with patients. Additional limitations include the small vegan-pregnancy evidence base, contextual strict-vegetarian data, differing national calcium guidelines, absence of a reproducible systematic search log, and uncalculated sample-menu nutrient totals.",
+            ar: "لا تزال المواد مسودات أكاديمية غير مختبرة سريرياً ولم تُراجع خارجياً بعد. كما تشمل القيود صغر قاعدة الأدلة الخاصة بالحمل النباتي، والاعتماد السياقي على بعض دراسات النباتيين الصارمين، واختلاف إرشادات الكالسيوم الوطنية، وعدم وجود سجل بحث منهجي متكرر، وعدم حساب إجمالي القيم الغذائية للقائمة التوضيحية."
+          },
+          conclusion: {
+            en: "This project delivers a structured, evidence-informed nurse-guided toolkit prototype tailored to second-trimester vegan pregnancy. Before any clinical deployment, it requires formal review by a maternity nurse and registered dietitian, nutrient verification of the sample menu, and institutional approval aligned with Jordanian antenatal protocols.",
+            ar: "يقدّم هذا المشروع نموذجاً أولياً منظماً ومبنياً على الأدلة لحقيبة تمريضية مخصصة للحمل النباتي في الثلث الثاني. وقبل أي تطبيق سريري، يتطلب مراجعة مهنية من ممرضة أمومة وأخصائي تغذية، والتحقق من القيم الغذائية للقائمة، والموافقة المؤسسية وفق بروتوكولات متابعة الحمل في الأردن."
+          },
+          recommendations: [
+            { en: "Obtain formal content review from a maternity nurse and registered dietitian using Appendix D.", ar: "إجراء مراجعة محتوى رسمية من ممرضة أمومة وأخصائي تغذية مسجّل باستخدام الملحق D." },
+            { en: "Revise all toolkit wording and visual cues based on documented professional feedback.", ar: "تعديل صياغة وأدوات الحقيبة بناءً على الملاحظات المهنية الموثقة." },
+            { en: "Calculate and verify the 7-day sample menu using exact food weights and current fortified-product labels.", ar: "حساب والتحقق من القيم الغذائية لقائمة الـ 7 أيام باستخدام أوزان دقيقة وملصقات المنتجات المدعّمة الحالية." },
+            { en: "Align referral pathways and supplement guidance with local Jordanian antenatal clinical protocols.", ar: "مواءمة مسارات الإحالة وإرشادات المكملات مع بروتوكولات رعاية الحمل المحلية في الأردن." },
+            { en: "Verify all dietary reference intakes against current authoritative guidelines and distinguish DRIs from supplement doses.", ar: "مراجعة جميع القيم المرجعية مقابل أحدث الإرشادات المعتمدة والتمييز بين القيم الغذائية وجرعات المكملات." },
+            { en: "Conduct an ethically approved usability pilot before making any claims of clinical effectiveness.", ar: "تنفيذ دراسة تجريبية لسهولة الاستخدام بموافقة أخلاقية قبل ادعاء أي فعالية سريرية." }
+          ]
+        }
+      },
+
       team: [
-        { name: "Alana Hthoumeh", id: "202313442" },
-        { name: "Ruaa Ibrahim", id: "202312113" },
-        { name: "Zeina Abu Khalaf", id: "202312259" },
-        { name: "Marah Hamza", id: "202511974" },
-        { name: "Muhannad Abu Al-Shaer", id: "202520078" }
+        { name: "Lana Handoumeh" },
+        { name: "Roaa Ibrahim" },
+        { name: "Zaina Abu Khalaf" },
+        { name: "Marah Hamza" },
+        { name: "Mohanad Abualshaar" }
       ],
 
       references: [
@@ -1270,7 +1339,18 @@
       let subContent = "";
       if (state.overviewSub === "aim") {
         subContent = `
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="space-y-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+              <div class="lg:col-span-7 bg-white rounded-xl border border-[#E3DFD3] p-6 space-y-2.5">
+                <div class="text-xs font-bold uppercase tracking-wider text-[#1F513B]">${state.lang === "ar" ? "المقدمة والخلفية العلمية" : "Introduction & Background"}</div>
+                <p class="text-sm text-[#1C231F] leading-relaxed">${pick(APP_DATA.academic.intro)}</p>
+              </div>
+              <div class="lg:col-span-5 bg-[#FBF1EA]/65 rounded-xl border border-[#B4622A]/25 p-6 space-y-2.5">
+                <div class="text-xs font-bold uppercase tracking-wider text-[#B4622A]">${state.lang === "ar" ? "مشكلة المشروع (Problem Statement)" : "Problem Statement"}</div>
+                <p class="text-sm text-[#1C231F] leading-relaxed">${pick(APP_DATA.academic.problem)}</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
             <div class="lg:col-span-7 bg-white rounded-xl border border-[#E3DFD3] p-6 sm:p-7 space-y-4">
               <h2 class="font-editorial text-xl sm:text-2xl font-semibold text-[#1C231F]">${t("aimTitle")}</h2>
               <p class="text-sm font-medium text-[#1F513B] bg-[#EAF2EE]/70 rounded-xl p-4 leading-relaxed">
@@ -1313,10 +1393,20 @@
               </div>
             </div>
           </div>
+          </div>
         `;
       } else if (state.overviewSub === "workflow") {
         subContent = `
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              ${APP_DATA.academic.methodology.map(m => `
+                <div class="bg-white rounded-xl border border-[#E3DFD3] p-4 space-y-1.5">
+                  <div class="text-xs font-bold uppercase tracking-wider text-[#1F513B]">${pick(m.k)}</div>
+                  <p class="text-xs sm:text-[13px] text-[#1C231F] leading-relaxed">${pick(m.v)}</p>
+                </div>
+              `).join("")}
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
             <div class="lg:col-span-7 bg-white rounded-xl border border-[#E3DFD3] p-6 sm:p-7 space-y-4">
               <h2 class="font-editorial text-xl sm:text-2xl font-semibold text-[#1C231F]">${t("workflowTitle")}</h2>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -1341,10 +1431,15 @@
               </div>
             </div>
           </div>
+          </div>
         `;
       } else {
         subContent = `
           <div class="space-y-5">
+            <div class="bg-white rounded-xl border border-[#E3DFD3] p-5 space-y-1.5">
+              <div class="text-xs font-bold uppercase tracking-wider text-[#1F513B]">${state.lang === "ar" ? "استراتيجية البحث (Search Strategy)" : "Search Strategy (2022–2026)"}</div>
+              <p class="text-xs sm:text-sm text-[#1C231F] leading-relaxed">${pick(APP_DATA.academic.searchStrategy)}</p>
+            </div>
             <div class="bg-[#FBF1EA] border border-[#B4622A]/25 rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center gap-4">
               <div class="shrink-0 px-3 py-1.5 rounded-lg bg-white border border-[#B4622A]/25 text-xs font-bold text-[#B4622A] tabular-nums">
                 NIH ODS 1,000 mg vs. HSE 1,500 mg
@@ -1367,6 +1462,10 @@
                 </article>
               `).join("")}
             </div>
+            <div class="bg-[#EAF2EE]/70 rounded-xl border border-[#1F513B]/25 p-5 space-y-1.5">
+              <div class="text-xs font-bold uppercase tracking-wider text-[#1F513B]">${state.lang === "ar" ? "الفجوة البحثية (Research Gap)" : "Research Gap Addressed"}</div>
+              <p class="text-xs sm:text-sm text-[#1C231F] leading-relaxed">${pick(APP_DATA.academic.researchGap)}</p>
+            </div>
           </div>
         `;
       }
@@ -1384,6 +1483,9 @@
               </h1>
               <p class="text-base text-[#56615B] leading-relaxed max-w-xl">
                 ${t("heroDesc")}
+              </p>
+              <p class="text-xs text-[#56615B] border-s-2 border-[#1F513B]/40 ps-3 leading-relaxed max-w-xl">
+                <span class="font-semibold text-[#1C231F]">${state.lang === "ar" ? "عنوان المشروع:" : "Project Title:"}</span> ${pick(APP_DATA.academic.fullTitle)}
               </p>
               <div class="flex flex-wrap items-center gap-3 pt-1">
                 <button type="button" data-jump="assessment" class="tactile-btn px-5 py-2.5 rounded-lg bg-[#1F513B] hover:bg-[#163B2B] text-white text-sm font-semibold">
@@ -2067,6 +2169,10 @@
               class="tactile-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold border ${state.revSub === "form" ? "bg-[#1F513B] text-white border-[#1F513B]" : "bg-white text-[#56615B] border-[#CFC9B8] hover:text-[#1C231F]"}">
               ${state.lang === "ar" ? "نموذج المراجعة المهنية" : "Content-Review Form"}
             </button>
+            <button type="button" data-revsub="discussion"
+              class="tactile-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold border ${state.revSub === "discussion" ? "bg-[#1F513B] text-white border-[#1F513B]" : "bg-white text-[#56615B] border-[#CFC9B8] hover:text-[#1C231F]"}">
+              ${state.lang === "ar" ? "الأخلاقيات والمناقشة والتوصيات" : "Ethics, Discussion & Conclusion"}
+            </button>
             <button type="button" data-revsub="refs"
               class="tactile-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold border ${state.revSub === "refs" ? "bg-[#1F513B] text-white border-[#1F513B]" : "bg-white text-[#56615B] border-[#CFC9B8] hover:text-[#1C231F]"}">
               ${state.lang === "ar" ? "الفريق والمصادر العلمية" : "Team & References"}
@@ -2151,6 +2257,46 @@
             </div>
           </div>
         </section>
+      ` : state.revSub === "discussion" ? `
+        <section class="space-y-6">
+          <div class="bg-[#FBF1EA]/70 rounded-xl border border-[#B4622A]/25 p-6 space-y-3">
+            <h2 class="font-editorial text-xl font-semibold text-[#1C231F]">${state.lang === "ar" ? "الأخلاقيات، الخصوصية، والسلامة السريرية" : "Ethics, Privacy & Clinical Safety"}</h2>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm text-[#1C231F]">
+              ${APP_DATA.academic.ethics.map(e => `
+                <li class="bg-white rounded-lg border border-[#E3DFD3] p-3.5 leading-relaxed">${pick(e)}</li>
+              `).join("")}
+            </ul>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-6 bg-white rounded-xl border border-[#E3DFD3] p-6 space-y-4">
+              <div>
+                <h3 class="text-xs font-bold uppercase tracking-wider text-[#1F513B]">${state.lang === "ar" ? "مخرجات التطوير (Development Outputs)" : "Development Outputs (Non-Clinical)"}</h3>
+                <p class="text-sm text-[#1C231F] leading-relaxed mt-1.5">${pick(APP_DATA.academic.discussion.outputs)}</p>
+              </div>
+              <div class="pt-4 border-t border-[#E3DFD3]">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-[#B4622A]">${state.lang === "ar" ? "حدود المشروع (Limitations)" : "Project Limitations"}</h3>
+                <p class="text-sm text-[#1C231F] leading-relaxed mt-1.5">${pick(APP_DATA.academic.discussion.limitations)}</p>
+              </div>
+              <div class="pt-4 border-t border-[#E3DFD3]">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-[#1F513B]">${state.lang === "ar" ? "الخاتمة (Conclusion)" : "Conclusion"}</h3>
+                <p class="text-sm text-[#1C231F] leading-relaxed mt-1.5">${pick(APP_DATA.academic.discussion.conclusion)}</p>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 bg-white rounded-xl border border-[#E3DFD3] p-6 space-y-3">
+              <h3 class="font-editorial text-xl font-semibold text-[#1C231F]">${state.lang === "ar" ? "التوصيات (Recommendations)" : "Recommendations"}</h3>
+              <ol class="space-y-2.5 text-sm text-[#1C231F]">
+                ${APP_DATA.academic.discussion.recommendations.map((rec, i) => `
+                  <li class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-[#EAF2EE] text-[#1F513B] text-xs font-bold flex items-center justify-center shrink-0 tabular-nums mt-0.5">${i + 1}</span>
+                    <span class="leading-relaxed">${pick(rec)}</span>
+                  </li>
+                `).join("")}
+              </ol>
+            </div>
+          </div>
+        </section>
       ` : `
         <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
           <div class="lg:col-span-4 bg-white rounded-xl border border-[#E3DFD3] p-6 space-y-4">
@@ -2162,9 +2308,9 @@
             </div>
             <ul class="space-y-2 text-sm">
               ${APP_DATA.team.map(m => `
-                <li class="flex items-center justify-between gap-2">
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#1F513B] shrink-0"></span>
                   <span class="font-medium text-[#1C231F]">${m.name}</span>
-                  <span class="text-xs text-[#56615B] tabular-nums">${m.id}</span>
                 </li>
               `).join("")}
             </ul>
